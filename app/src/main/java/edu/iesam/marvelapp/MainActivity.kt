@@ -99,23 +99,14 @@ class MainActivity : AppCompatActivity() {
 
     private fun renderLoading(isLoading: Boolean) {
 
-    }
-
-    private fun renderError(errorApp: ErrorApp?) {
-        errorApp?.let {
-            when(it) {
-                ErrorApp.Internet -> TODO()
-                ErrorApp.LocalData -> TODO()
-                ErrorApp.RemoteData -> TODO()
-                ErrorApp.Unknown -> TODO()
-
-            }
-        }
-    }
-
-    fun renderEmptySuperHeroList() {}
-
-    private fun renderSuperHeroList(superHero: List<SuperHero>) {
-        this.adapterSuperHero.submitList(superHero)
+        //Crear un fichero SharedPreferences para verlo
+//        val xml = SuperHeroXmlLocalDataSource(this)
+//        xml.save(mutableListOf(
+//            SuperHero("1", "Superman", "super-man", "https://man"),
+//            SuperHero("2", "Batman", "bat-man", "https://woman"),
+//            SuperHero("3", "SuperDog", "super-dog", "https://dog")))
+//
+//        val superHero = xml.findById("2")
+//        Log.d(MainActivity::class.java.simpleName, superHero.toString())
     }
 }
