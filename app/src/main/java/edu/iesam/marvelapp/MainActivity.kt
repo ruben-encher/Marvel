@@ -109,4 +109,21 @@ class MainActivity : AppCompatActivity() {
 //        val superHero = xml.findById("2")
 //        Log.d(MainActivity::class.java.simpleName, superHero.toString())
     }
+    private fun renderError(errorApp: ErrorApp?) {
+        errorApp?.let {
+            when(it) {
+                ErrorApp.Internet -> TODO()
+                ErrorApp.LocalData -> TODO()
+                ErrorApp.RemoteData -> TODO()
+                ErrorApp.Unknown -> TODO()
+            }
+        }
+    }
+
+    private fun renderEmptySuperHeroList() {
+
+    }
+    private fun renderSuperHeroList(superHero: List<SuperHero>) {
+        this.adapterSuperHero.submitList(superHero)
+    }
 }
