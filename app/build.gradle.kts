@@ -42,6 +42,14 @@ dependencies {
     implementation(libs.gson)
     implementation(libs.kSerialization)
 
+    // Retrofit
+    implementation(libs.retrofit)
+    implementation(libs.converter.gson)
+    implementation(libs.logging.interceptor)
+
+    //Coil load image library
+    implementation(libs.coil)
+
 
     testImplementation(libs.mockk)
     testImplementation(libs.junit)
